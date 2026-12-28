@@ -44,13 +44,13 @@ describe('movement guide videos', () => {
     expect(birdDog?.phases).toHaveLength(3);
   });
 
-  it.each(['plank-rotation', 'dead-bug', 'chin-tuck', 'side-neck-isometric'])('keeps %s on its photo guide', (id) => {
+  it.each(['plank-rotation', 'dead-bug', 'chin-tuck'])('keeps %s on its photo guide', (id) => {
     expect(exerciseCatalog[id].video).toBeUndefined();
     expect(exerciseCatalog[id].phases).toHaveLength(3);
   });
 
   it.each(Object.entries(videos))('connects %s to its MP4 at either deployment base path', (id, video) => {
-    expect(exerciseCatalog[id].video).toContain(`${video}?v=20261003-hires-partial`);
+    expect(exerciseCatalog[id].video).toContain(`${video}?v=20261228-flow`);
     expect(readFileSync(resolve('public', video.slice(1))).subarray(4, 8).toString()).toBe('ftyp');
   });
 
@@ -76,10 +76,10 @@ describe('movement guide videos', () => {
     }
   });
 
-  it('ships exactly the 22 available videos and maps every file', () => {
+  it('ships exactly the 23 available videos and maps every file', () => {
     expect(Object.keys(exerciseCatalog)).toHaveLength(26);
-    expect(Object.keys(videos)).toHaveLength(22);
-    expect(Object.keys(approved)).toHaveLength(21);
+    expect(Object.keys(videos)).toHaveLength(23);
+    expect(Object.keys(approved)).toHaveLength(22);
     const files = readdirSync(resolve('public/exercises/videos')).filter((file) => file.endsWith('.mp4'));
     expect(files.sort()).toEqual([...renderedVideos].sort());
   });

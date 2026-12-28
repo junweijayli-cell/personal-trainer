@@ -1050,15 +1050,15 @@
     "release_tier": "1152x1536-high-resolution"
   },
   "medicine-ball-press": {
-    "sha256": "625bc5f5a2b976d57a703f9b0e79ec21b4fb9e1e405b9b6193e4a3be9bf237bb",
+    "sha256": "4c3c71aa3d8dfde3bf069cc622bb69c8dabfec2f7b2f254a810a96e678014b68",
     "review": {
       "accepted": true,
-      "notes": "Reviewed overhead finish/opening reference, 24 intermediate full-body frames, foot and ball/grip detail crops at 0/40/87/130/176/191 and uninterrupted normal-speed playback through eight seconds. Two complete controlled cycles lower the ball to the chest, descend into a squat, rise and press overhead, with brief pauses. Both soles keep their original positions and stance width, and the same round ball stays in continuous two-hand contact. Head, fingers and complete ball remain inside the fixed frame at both overhead positions, resolving previous clipping. Stable identity, coherent anatomy, room, camera and full-body framing; opening and closing overhead poses match. Two complete cycles accepted despite one requested.",
-      "reviewed_at": 1788654461.7258627
+      "notes": "Two squat to press cycles with the ball returning to chest level as the knees bend, rising overhead at full extension. Feet and grip remain consistent, with full framing and matching endpoints.",
+      "reviewed_at": 1798455350.676687
     },
     "settings": {
-      "width": 768,
-      "height": 1024,
+      "width": 1152,
+      "height": 1536,
       "fps": 24,
       "frames": 192,
       "steps": 20,
@@ -1084,18 +1084,77 @@
       }
     ],
     "workflow_sha256": "7eed906c830e65087f4e7e3e9256e44ab463d916f3b5b0e9ebe9c4dfc03d245c",
+    "actual_graph_sha256": "4eb88277f703cd2f4d0cb10ae92c7f9bd99e11c7c9bb08852824b06b1c4acf7f",
     "prompt": "Photorealistic exercise instruction: Medicine-ball squat to press. The same adult female trainer as the supplied reference images, with identical face, hair, dark workout clothing, lime shoes, proportions, equipment, room and lighting. One continuous locked-off tripod shot. Entire body and all working equipment remain visible. Natural controlled movement at real speed; anatomically coherent joints and hands, stable contact with the floor and equipment. The reference poses constrain the movement. Begin standing tall with the ball overhead exactly as in the opening reference, with the entire ball and all fingertips visible. Lower the ball to the chest, then sit back into a controlled squat with knees tracking over the planted feet. Pause briefly, stand smoothly and press the ball back only to the opening overhead position. Keep ribs down, the same stance and continuous two-hand contact with the same rigid ball. Preserve the fixed camera and visible margin above the ball throughout. Return smoothly to the opening pose, with matched body position and zero camera movement at the loop boundary. No cuts, zooms, panning, morphing, sliding feet, extra limbs, text, logos, music, speech, or theatrical gestures. Audio: silence. Exactly one complete controlled cycle over eight seconds, beginning in the fully framed overhead standing pose shown in the opening image. During 0 to 3 seconds lower the ball smoothly to the chest and bend hips and knees into a comfortable squat, with knees tracking over the planted shoes. Pause briefly around 3 to 4 seconds. During 4 to 7 seconds stand smoothly and press the ball back to exactly its original overhead height and position; settle by eight seconds. The entire ball and every fingertip remain inside the image, with the same visible margin above the ball as at the opening. Never reach higher than the opening pose, stretch the arms beyond it or lift the shoulders to the ears. Both shoes remain at precisely the original floor contacts with unchanged stance width and toe angles. Keep ribs down, continuous two-hand grip, the same rigid spherical ball, stable identity, room and camera. No zoom, pan, camera shift, cropped equipment, sliding feet, bounce or extra partial repetition.",
     "models": {
       "unet_name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
       "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
       "vae_name": "minimax_h3_video_vae_fp16.safetensors"
     },
-    "elapsed_seconds": 1297,
-    "bytes": 938998,
-    "prompt_id": "71413bae-d997-4fe8-a58b-90f4a667af1b",
-    "attempt": 3,
-    "peak_gpu_memory_mib": 7150,
-    "peak_system_ram_used_bytes": 62668709888
+    "elapsed_seconds": 11049,
+    "execution_seconds": 11019.623,
+    "bytes": 1874825,
+    "prompt_id": "f4bfccde-ebc7-44e1-ae9e-cdb9c3f0c5ea",
+    "attempt": 1,
+    "peak_gpu_memory_mib": 11761,
+    "technical_checks": {
+      "passed": true,
+      "checked_at": 1791577933.5033073,
+      "frames_for_inspection": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        119,
+        143,
+        167,
+        191
+      ],
+      "full_decode": true
+    },
+    "review_encoding": {
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "crf": 19,
+      "preset": "slow",
+      "audio": false,
+      "faststart": true
+    },
+    "release_tier": "1152x1536-high-resolution"
+  },
+  "side-neck-isometric": {
+    "sha256": "ac7feda32953e8a1d421cc01933986afd76205b8da44570417f045059b93a17e",
+    "review": {
+      "accepted": true,
+      "notes": "The upright seated hold keeps the palm at the temple, elbow raised and opposite hand on the thigh. Subtle breathing and blinks with no head or chair drift. Both shoes and the entire chair remain visible, with a stable loop.",
+      "reviewed_at": 1798456064.136
+    },
+    "settings": {
+      "width": 1152,
+      "height": 1536,
+      "frames": 192,
+      "fps": 24
+    },
+    "source": "https://flow.google.com/u/3/project/f1cfc3f8-f062-429a-9db2-0343e0b39c64/edit/56c813e0-50cb-431b-913b-b7fb9087aad9",
+    "models": {
+      "image": "Nano Banana 3",
+      "video": "Omni 1.2 Flash"
+    },
+    "export": "1080p upscale, 864x1536 content, 144px side margins",
+    "bytes": 2237505,
+    "technical_checks": {
+      "passed": true,
+      "full_decode": true
+    },
+    "review_encoding": {
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "crf": 19,
+      "audio": false,
+      "faststart": true
+    },
+    "release_tier": "1152x1536-padded-flow"
   },
   "squat": {
     "sha256": "b195ef821a1b77d5ee02138e84fb25286bf2a20f202170a4db39fd2095a8be4c",
@@ -1246,15 +1305,15 @@
     "release_tier": "1152x1536-high-resolution"
   },
   "stationary-bike": {
-    "sha256": "bf455ed3a3177a4e3360765750df784443cc10fbdbfd8596e50d42159143fce5",
+    "sha256": "bc4740e8bc887615e11b12303792c998a01f623836f1f0fd5f05c9fa3d884023",
     "review": {
       "accepted": true,
-      "notes": "Reviewed the opening reference, 24 intermediate full-body frames, 18 full-resolution crank crops spanning early and late revolutions, base crops at frames 0/96/191, and uninterrupted normal-speed browser playback through eight seconds. Continuous smooth forward pedaling with naturally alternating knees and opposing pedals. Both shoes stay strapped to connected pedals rotating around one stationary axle; no duplicated or bending crank connection. Bike housing, seatpost, handles and floor supports remain stable. Trainer identity, seated contact, grips and anatomy are consistent; complete trainer and bike stay visible, with matched opening/closing pedal phase and a natural loop. The earlier axle and crank deformation is resolved.",
-      "reviewed_at": 1788644124.2996202
+      "notes": "Repeated pedal revolutions with opposite knees rising and falling, feet held on the pedals, stable handlebars and seat, full framing and matching pedal phase at the loop.",
+      "reviewed_at": 1798455350.7267623
     },
     "settings": {
-      "width": 768,
-      "height": 1024,
+      "width": 1152,
+      "height": 1536,
       "fps": 24,
       "frames": 192,
       "steps": 20,
@@ -1280,18 +1339,44 @@
       }
     ],
     "workflow_sha256": "7eed906c830e65087f4e7e3e9256e44ab463d916f3b5b0e9ebe9c4dfc03d245c",
+    "actual_graph_sha256": "760fdf645d5428d18254517b56fb922a468f65cfdd1bae83729f39d75979470d",
     "prompt": "Photorealistic exercise instruction: Stationary bike intervals. The same adult female trainer as the supplied reference images, with identical face, hair, dark workout clothing, lime shoes, proportions, equipment, room and lighting. One continuous locked-off tripod shot. Entire body and all working equipment remain visible. Natural controlled movement at real speed; anatomically coherent joints and hands, stable contact with the floor and equipment. The reference poses constrain the movement. Pedal the stationary bike smoothly at a steady moderate cadence throughout, completing several natural revolutions. Feet stay attached to opposite pedals and follow circles around the crank. Seat, frame, handlebars and wheels remain fixed; shoulders stay relaxed. Finish at the same pedal phase as the opening for a natural loop. Return smoothly to the opening pose, with matched body position and zero camera movement at the loop boundary. No cuts, zooms, panning, morphing, sliding feet, extra limbs, text, logos, music, speech, or theatrical gestures. Audio: silence. Preserve the same rigid bike from the opening image for the whole clip. There is exactly ONE fixed pedal-crank axle at one unchanging point in the housing, with two straight crank arms of constant equal length on opposite sides, always 180 degrees apart. Both attached pedals revolve smoothly in circles around that same axle; the crank arms never bend, duplicate, detach or change length, and no second axle appears. Keep each shoe strapped continuously to its own pedal. Complete four steady forward revolutions over eight seconds and end at the opening pedal phase. Keep the seat, seatpost, housing, handlebar stem, grips and floor supports fixed in shape and location. Remain seated with relaxed shoulders, natural alternating knees, unchanged grip, stable camera and full-body framing.",
     "models": {
       "unet_name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
       "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
       "vae_name": "minimax_h3_video_vae_fp16.safetensors"
     },
-    "elapsed_seconds": 1297,
-    "bytes": 1181610,
-    "prompt_id": "a83a5e65-a5bd-4ce1-bfa8-53149db5f858",
-    "attempt": 2,
-    "peak_gpu_memory_mib": 7374,
-    "peak_system_ram_used_bytes": 62905790464
+    "elapsed_seconds": 10988,
+    "execution_seconds": 10964.124,
+    "bytes": 2060799,
+    "prompt_id": "e28a5708-bddb-483a-a9b0-c392257ec5bc",
+    "attempt": 1,
+    "peak_gpu_memory_mib": 11769,
+    "technical_checks": {
+      "passed": true,
+      "checked_at": 1791588926.0201523,
+      "frames_for_inspection": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        119,
+        143,
+        167,
+        191
+      ],
+      "full_decode": true
+    },
+    "review_encoding": {
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "crf": 19,
+      "preset": "slow",
+      "audio": false,
+      "faststart": true
+    },
+    "release_tier": "1152x1536-high-resolution"
   },
   "suspension-row": {
     "sha256": "b6fb8796a485d5c8655fd624020ffdcc3f52611586a20c94c07af226a02e8e01",
@@ -1368,51 +1453,36 @@
     "release_tier": "1152x1536-high-resolution"
   },
   "upper-trap-stretch": {
-    "sha256": "6d9d2ef7d222333df8c7954c6759520de4bd0bddc5cefb15a044e5c9ba0226b2",
+    "sha256": "cf99e120253eee319fad0e262dbb6ac1e10f37e51878098ceb0074c82eee643a",
     "review": {
       "accepted": true,
-      "notes": "Compared opening reference, 24 intermediate frames and uninterrupted normal-speed browser playback through 8 seconds. One gentle lateral head tilt, brief breathing hold and controlled return to neutral; shoulders stay relaxed, seated support and both feet remain stable, hands stay at bench edges without pulling the head. Consistent trainer, clothing, anatomy, rigid bench, room and fixed camera; complete body visible and matching opening/closing posture. No morphing, sliding or cuts.",
-      "reviewed_at": 1788630604.099546
+      "notes": "The seated trainer straightens from a gentle right tilt, holds neutral, then returns to the opening position. Hands stay on thighs, feet planted, shoulders level, bench and shoes visible. Checked the full eight-second export and intermediate frames.",
+      "reviewed_at": 1798455583.365
     },
     "settings": {
-      "width": 768,
-      "height": 1024,
-      "fps": 24,
+      "width": 1152,
+      "height": 1536,
       "frames": 192,
-      "steps": 20,
-      "turbo": false,
-      "tiled_decode": false,
-      "seed": 84273060691131
+      "fps": 24
     },
-    "sources": [
-      {
-        "phase": "start",
-        "path": "public/exercises/phase-guides/upper-trap-stretch-start.webp",
-        "sha256": "573bed243a7a4e44006c3eacd0a1c9d54a32991265da7ea5ee764f7adf03f208"
-      },
-      {
-        "phase": "middle",
-        "path": "public/exercises/phase-guides/upper-trap-stretch-middle.webp",
-        "sha256": "49abc2e11648b8fe59fe9ab0e2152ef5b662587df2cc7e8d9322ec616f85b1c0"
-      },
-      {
-        "phase": "finish",
-        "path": "public/exercises/phase-guides/upper-trap-stretch-finish.webp",
-        "sha256": "b6195205f6cc47b09c640a727cc756d73adf3527977e114c92e7989f310c82e9"
-      }
-    ],
-    "workflow_sha256": "7eed906c830e65087f4e7e3e9256e44ab463d916f3b5b0e9ebe9c4dfc03d245c",
-    "prompt": "Photorealistic exercise instruction: Upper-trap stretch. The same adult female trainer as the supplied reference images, with identical face, hair, dark workout clothing, lime shoes, proportions, equipment, room and lighting. One continuous locked-off tripod shot. Entire body and all working equipment remain visible. Natural controlled movement at real speed; anatomically coherent joints and hands, stable contact with the floor and equipment. The reference poses constrain the movement. Remain seated on the same wooden bench as the opening image, with feet planted and shoulders relaxed. Gently hold the edge of the bench with one hand and tilt the head a small distance away from that shoulder. Hold a mild stretch with natural breathing, then return smoothly to neutral. Keep face forward; do not pull the head with the hand. Remain seated throughout; the bench and camera remain fixed. Return smoothly to the opening pose, with matched body position and zero camera movement at the loop boundary. No cuts, zooms, panning, morphing, sliding feet, extra limbs, text, logos, music, speech, or theatrical gestures. Audio: silence.",
+    "source": "https://flow.google.com/u/3/project/f1cfc3f8-f062-429a-9db2-0343e0b39c64/edit/aeb207b8-4ed2-4662-9af0-d23b913e06ce",
     "models": {
-      "unet_name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
-      "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
-      "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+      "image": "Nano Banana 3",
+      "video": "Omni 1.2 Flash"
     },
-    "elapsed_seconds": 1358,
-    "bytes": 556337,
-    "prompt_id": "0fed021d-146b-462f-a46b-a518ba8fd6fd",
-    "attempt": 1,
-    "peak_gpu_memory_mib": 8581,
-    "peak_system_ram_used_bytes": 62045995008
+    "export": "1080p upscale, 864x1536 content, 144px side margins",
+    "bytes": 2119610,
+    "technical_checks": {
+      "passed": true,
+      "full_decode": true
+    },
+    "review_encoding": {
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "crf": 19,
+      "audio": false,
+      "faststart": true
+    },
+    "release_tier": "1152x1536-padded-flow"
   }
 }
