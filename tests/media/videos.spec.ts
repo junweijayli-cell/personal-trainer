@@ -102,7 +102,7 @@ test('switching previews selects the new video and clears the previous playback 
   await page.getByRole('button', { name: /Forearm plank/i }).click();
   const video = page.getByRole('dialog').locator('video');
   await expect.poll(() => video.evaluate((v: HTMLVideoElement) => v.currentTime)).toBeGreaterThan(0.3);
-  expect(await video.evaluate((v: HTMLVideoElement) => v.currentSrc)).toContain('/forearm-plank.mp4?v=20261003-hires-partial');
+  expect(await video.evaluate((v: HTMLVideoElement) => v.currentSrc)).toContain('/forearm-plank.mp4?v=20261228-flow');
 });
 
 test('workout previews pause the demonstration behind the dialog', async ({ page, baseURL }) => {
