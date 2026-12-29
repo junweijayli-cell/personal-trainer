@@ -10,13 +10,14 @@ const renderedVideos = Object.values(videos).map((path) => path.split('/').at(-1
 const highResolutionExercises = [
   'band-row', 'barbell-squat', 'cable-chest-press', 'dumbbell-floor-press',
   'dumbbell-rdl', 'dumbbell-row', 'glute-bridge', 'goblet-squat',
-  'incline-pushup', 'kettlebell-deadlift', 'lat-pulldown', 'leg-press',
+  'incline-pushup', 'kettlebell-deadlift', 'lat-pulldown',
   'squat', 'stability-ball-curl', 'suspension-row',
 ] as const;
 
 const flowExercises = [
   'side-neck-isometric', 'upper-trap-stretch', 'plank-rotation', 'dead-bug', 'chin-tuck',
   'reverse-lunge', 'forearm-plank', 'bird-dog', 'bench-step-up',
+  'leg-press', 'stationary-bike',
 ] as const;
 
 describe('movement guide videos', () => {
@@ -50,7 +51,7 @@ describe('movement guide videos', () => {
   });
 
   it.each(Object.entries(videos))('connects %s to its MP4 at either deployment base path', (id, video) => {
-    expect(exerciseCatalog[id].video).toContain(`${video}?v=20261229-fullres`);
+    expect(exerciseCatalog[id].video).toContain(`${video}?v=20261229-form`);
     expect(readFileSync(resolve('public', video.slice(1))).subarray(4, 8).toString()).toBe('ftyp');
   });
 
