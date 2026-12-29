@@ -77,7 +77,11 @@ test('new video plays inside the workout guide with its complete frame and contr
   expect(await video.evaluate((v: HTMLVideoElement) => v.playsInline && v.controls)).toBe(true);
   expect(await video.evaluate((v) => getComputedStyle(v).objectFit)).toBe('contain');
   const frame = await video.boundingBox();
-  const container = await page.getByRole('dialog').locator('.preview-visual').boundingBox();
+  const dialog = page.getByRole('dialog');
+  const container = await dialog.locator('.preview-visual').boundingBox();
+  const bounds = await dialog.boundingBox();
+  expect(frame!.y).toBeGreaterThanOrEqual(bounds!.y - 1);
+  expect(frame!.y + frame!.height).toBeLessThanOrEqual(bounds!.y + bounds!.height + 1);
   expect(frame!.y + frame!.height).toBeLessThanOrEqual(container!.y + container!.height + 1);
   await page.getByRole('button', { name: 'Close movement guide' }).click();
   await expect(page.getByRole('dialog')).toHaveCount(0);

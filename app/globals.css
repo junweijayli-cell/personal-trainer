@@ -375,6 +375,13 @@ footer { display: flex; justify-content: space-between; padding: 34px 2px; color
 .preview-visual { position: relative; min-height: 540px; overflow: hidden; background: #eee9dd; }
 .preview-visual img, .preview-visual video { width: 100%; height: 100%; display: block; object-fit: cover; }
 .preview-visual .movement-video { object-fit: contain; }
+@media (min-width: 761px) {
+  .preview-visual:has(.movement-video) {
+    min-height: min(540px, 100vh - 40px);
+    max-height: calc(100vh - 40px);
+  }
+  .preview-visual:has(.movement-video) > span { display: none; }
+}
 .preview-visual .guide-mode-switch { padding-right: 60px; }
 .preview-visual > span { position: absolute; bottom: 15px; border-radius: 99px; background: var(--ink); color: white; padding: 7px 9px; font-size: 7px; font-weight: 850; }
 .preview-visual > span:first-of-type { left: 15px; }
