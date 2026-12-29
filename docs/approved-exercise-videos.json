@@ -1124,11 +1124,11 @@
     "release_tier": "1152x1536-high-resolution"
   },
   "side-neck-isometric": {
-    "sha256": "ac7feda32953e8a1d421cc01933986afd76205b8da44570417f045059b93a17e",
+    "sha256": "2ce1d47388e8acb059faeda3a157feb4a2e2111117f1b22d1c188ee203b8dc5e",
     "review": {
       "accepted": true,
-      "notes": "The upright seated hold keeps the palm at the temple, elbow raised and opposite hand on the thigh. Subtle breathing and blinks with no head or chair drift. Both shoes and the entire chair remain visible, with a stable loop.",
-      "reviewed_at": 1798456064.136
+      "notes": "Checked normal-speed playback through eight seconds, 16 intermediate samples and close views of the hand. The trainer matches the Smith-machine reference in face, smile, high ponytail, fitted charcoal tank, black leggings and lime shoes. Her right palm stays flush against her head above her ear. The opposite hand stays on her thigh. Gentle breathing and blinks during the hold, stable head, feet, padded bench and camera. Matching endpoints. The Move and Hold photos show the same stationary contact by design.",
+      "reviewed_at": 1798517186.1791198
     },
     "settings": {
       "width": 1152,
@@ -1136,13 +1136,31 @@
       "frames": 192,
       "fps": 24
     },
-    "source": "https://flow.google.com/u/3/project/f1cfc3f8-f062-429a-9db2-0343e0b39c64/edit/56c813e0-50cb-431b-913b-b7fb9087aad9",
+    "sources": [
+      {
+        "phase": "start",
+        "path": "public/exercises/phase-guides/side-neck-isometric-start.webp",
+        "sha256": "715d8e1c9f0cb860929ce1aa32e8adbf334bbf55debcc51fd909a88073546a59"
+      },
+      {
+        "phase": "middle",
+        "path": "public/exercises/phase-guides/side-neck-isometric-middle.webp",
+        "sha256": "a30f76f2d94de11bf959c88ce71c88381b5fd9f7095962a8f0d7ad3cc5b4f590"
+      },
+      {
+        "phase": "finish",
+        "path": "public/exercises/phase-guides/side-neck-isometric-finish.webp",
+        "sha256": "a30f76f2d94de11bf959c88ce71c88381b5fd9f7095962a8f0d7ad3cc5b4f590"
+      }
+    ],
+    "source": "https://flow.google.com/u/3/project/f1cfc3f8-f062-429a-9db2-0343e0b39c64/edit/6553b96e-bbab-44b9-a855-f14909ef0bb7",
     "models": {
       "image": "Nano Banana 3",
       "video": "Omni 1.2 Flash"
     },
     "export": "1080p upscale, 864x1536 content, 144px side margins",
-    "bytes": 2237505,
+    "release_tier": "1152x1536-padded-flow",
+    "bytes": 1097072,
     "technical_checks": {
       "passed": true,
       "full_decode": true
@@ -1154,7 +1172,7 @@
       "audio": false,
       "faststart": true
     },
-    "release_tier": "1152x1536-padded-flow"
+    "photo_source": "https://flow.google.com/u/3/project/f1cfc3f8-f062-429a-9db2-0343e0b39c64/chat/556c488b-d208-4205-8a46-d36e34a33e9a"
   },
   "squat": {
     "sha256": "b195ef821a1b77d5ee02138e84fb25286bf2a20f202170a4db39fd2095a8be4c",
@@ -1453,11 +1471,11 @@
     "release_tier": "1152x1536-high-resolution"
   },
   "upper-trap-stretch": {
-    "sha256": "cf99e120253eee319fad0e262dbb6ac1e10f37e51878098ceb0074c82eee643a",
+    "sha256": "1f41ec8bd7f1048d1308733541ac71a78c91e73aa9caf2c2bcef4e14e4356f90",
     "review": {
       "accepted": true,
-      "notes": "The seated trainer straightens from a gentle right tilt, holds neutral, then returns to the opening position. Hands stay on thighs, feet planted, shoulders level, bench and shoes visible. Checked the full eight-second export and intermediate frames.",
-      "reviewed_at": 1798455583.365
+      "notes": "Checked the entire eight-second loop at 1x, 16 samples and close views of the face against the Smith-machine and seated references. The same trainer tilts her head gently to one side, pauses and slowly returns upright. High ponytail, smile, fitted charcoal tank, black leggings, lime shoes and warm studio remain consistent. Stable bench, anchored hand, feet and framing throughout. All three photos stay seated on the original wooden bench.",
+      "reviewed_at": 1798517240.624465
     },
     "settings": {
       "width": 1152,
@@ -1465,13 +1483,31 @@
       "frames": 192,
       "fps": 24
     },
-    "source": "https://flow.google.com/u/3/project/f1cfc3f8-f062-429a-9db2-0343e0b39c64/edit/aeb207b8-4ed2-4662-9af0-d23b913e06ce",
+    "sources": [
+      {
+        "phase": "start",
+        "path": "public/exercises/phase-guides/upper-trap-stretch-start.webp",
+        "sha256": "573bed243a7a4e44006c3eacd0a1c9d54a32991265da7ea5ee764f7adf03f208"
+      },
+      {
+        "phase": "middle",
+        "path": "public/exercises/phase-guides/upper-trap-stretch-middle.webp",
+        "sha256": "1693e3854a20015cb946742063934d923d5a74838e86d1aa26016c771edaf2a1"
+      },
+      {
+        "phase": "finish",
+        "path": "public/exercises/phase-guides/upper-trap-stretch-finish.webp",
+        "sha256": "de097e54fb28a36eb0e6c0ed80a1cea5cd9adea8f55e8bd5715c63c89e7bdeb9"
+      }
+    ],
+    "source": "https://flow.google.com/u/3/project/f1cfc3f8-f062-429a-9db2-0343e0b39c64/edit/4dfa77f2-9039-45a0-9a69-4e816e445ad8",
     "models": {
-      "image": "Nano Banana 3",
+      "image": "Original TrainWell seated setup photo",
       "video": "Omni 1.2 Flash"
     },
     "export": "1080p upscale, 864x1536 content, 144px side margins",
-    "bytes": 2119610,
+    "release_tier": "1152x1536-padded-flow",
+    "bytes": 1148043,
     "technical_checks": {
       "passed": true,
       "full_decode": true
@@ -1483,6 +1519,7 @@
       "audio": false,
       "faststart": true
     },
-    "release_tier": "1152x1536-padded-flow"
+    "photo_source": "7fd933c:public/exercises/videos/upper-trap-stretch.mp4",
+    "photo_source_sha256": "6d9d2ef7d222333df8c7954c6759520de4bd0bddc5cefb15a044e5c9ba0226b2"
   }
 }

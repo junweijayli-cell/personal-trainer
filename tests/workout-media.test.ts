@@ -50,7 +50,7 @@ describe('movement guide videos', () => {
   });
 
   it.each(Object.entries(videos))('connects %s to its MP4 at either deployment base path', (id, video) => {
-    expect(exerciseCatalog[id].video).toContain(`${video}?v=20261228-flow`);
+    expect(exerciseCatalog[id].video).toContain(`${video}?v=20261229-trainer`);
     expect(readFileSync(resolve('public', video.slice(1))).subarray(4, 8).toString()).toBe('ftyp');
   });
 
@@ -60,6 +60,16 @@ describe('movement guide videos', () => {
     expect(evidence.settings).toMatchObject({ width: 1152, height: 1536, fps: 24, frames: 124, steps: 20, turbo: false });
     expect(evidence.review_encoding).toMatchObject({ codec: 'h264', pix_fmt: 'yuv420p', crf: 19, audio: false, faststart: true });
     expect(evidence.technical_checks).toMatchObject({ passed: true, full_decode: true });
+  });
+
+  it.each(['side-neck-isometric', 'upper-trap-stretch'] as const)('keeps the reviewed trainer photos and video together for %s', (id) => {
+    const evidence = approved[id];
+    expect(evidence.settings).toMatchObject({ width: 1152, height: 1536, fps: 24, frames: 192 });
+    expect(evidence.review_encoding).toMatchObject({ codec: 'h264', pix_fmt: 'yuv420p', crf: 19, audio: false, faststart: true });
+    expect(evidence.sources).toEqual(exerciseCatalog[id].phases.map(({ id: phase }) => {
+      const path = `public/exercises/phase-guides/${id}-${phase}.webp`;
+      return { phase, path, sha256: createHash('sha256').update(readFileSync(resolve(path))).digest('hex') };
+    }));
   });
 
   it.each(Object.entries(approved))('ships the unchanged reviewed %s candidate', (id, evidence) => {
