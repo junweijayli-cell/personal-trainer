@@ -148,21 +148,17 @@
     "release_tier": "1152x1536-high-resolution"
   },
   "bench-step-up": {
-    "sha256": "e597b2933011dd9fdae005b263b29d6773d37e6de9b83c59cefd1554f98f82e2",
+    "sha256": "d9bfd3dbba74d47e88e274d7da4e68ef55c411149f9c32337c0494484405b927",
     "review": {
       "accepted": true,
-      "notes": "Reviewed the finish/opening reference,24 intermediate frames,full-resolution support crops at frames0/40/128/191,and uninterrupted1x playback through8 seconds. Two complete controlled descents place the free foot on the floor behind the bench, followed by ascents and knee lifts to the opening pose. The same supporting shoe remains fixed on the bench throughout; no alternating marching or extra isolated knee lifts. Although one cycle was requested,both actual cycles are complete and smoothly paced. Previous head cropping and bench deformation are resolved. Full head,body,hands and equipment stay in frame; stable identity,anatomy,bench floor contacts and camera,with a natural matched loop.",
-      "reviewed_at": 1788639269.520771
+      "notes": "Checked the full eight-second loop at 1x and inspected the bench and shoe contacts closely. The working foot is set flat on the bench before the lift and stays there. The trainer extends the supporting leg, balances with the other knee raised and descends to the floor. Bench stays fixed and both shoes and ponytail are visible. The same trainer, lighting and outfit are maintained. One side shown.",
+      "reviewed_at": 1798527508.5160165
     },
     "settings": {
-      "width": 768,
-      "height": 1024,
-      "fps": 24,
+      "width": 1152,
+      "height": 1536,
       "frames": 192,
-      "steps": 20,
-      "turbo": false,
-      "tiled_decode": false,
-      "seed": 167507756058442
+      "fps": 24
     },
     "sources": [
       {
@@ -181,36 +177,38 @@
         "sha256": "35793a17536c1b997a0b5926310782fcf1e91bb3266cbe43ef3bf4ad520b20b2"
       }
     ],
-    "workflow_sha256": "7eed906c830e65087f4e7e3e9256e44ab463d916f3b5b0e9ebe9c4dfc03d245c",
-    "prompt": "Photorealistic exercise instruction: Bench step-up. The same adult female trainer as the supplied reference images, with identical face, hair, dark workout clothing, lime shoes, proportions, equipment, room and lighting. One continuous locked-off tripod shot. Entire body and all working equipment remain visible. Natural controlled movement at real speed; anatomically coherent joints and hands, stable contact with the floor and equipment. The reference poses constrain the movement. Begin at the highest step-up position in the reference with one foot fully planted on the bench and the other knee raised. Lower the raised foot backward to the floor while bending the supporting knee under control. Pause briefly, then drive through the same planted bench foot to rise and return the moving knee to the opening height. Show exactly one controlled descent and ascent, with no alternating knee lifts. Keep the supporting shoe, bench and camera fixed and preserve full headroom. Return smoothly to the opening pose, with matched body position and zero camera movement at the loop boundary. No cuts, zooms, panning, morphing, sliding feet, extra limbs, text, logos, music, speech, or theatrical gestures. Audio: silence. Begin at the high position shown in the opening reference, with one support foot firmly planted on the bench and the other knee raised. Keep that SAME support foot on the bench throughout. From 0 to 3 seconds move the raised foot backward and lower it gently to the floor behind the bench while the support knee bends under control. Pause briefly in the low step-up stance. From 4 to 7 seconds push through the planted bench foot, straighten the support knee to rise, and lift the moving knee to the original opening height. Settle into the identical opening pose by 8 seconds. Exactly one descent and ascent. No alternating knees, marching, extra knee lifts, hopping or stepping both feet together on the bench. Keep the bench completely rigid at its opening floor coordinates and preserve the original camera scale and headroom; the full head, body and equipment stay visible.",
+    "source": "https://flow.google.com/u/3/project/f1cfc3f8-f062-429a-9db2-0343e0b39c64/chat/3fe40845-1c0c-455b-8952-c29eb064b9f5",
     "models": {
-      "unet_name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
-      "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
-      "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+      "image": "Nano Banana 3",
+      "video": "Omni 1.2 Flash"
     },
-    "elapsed_seconds": 1297,
-    "bytes": 894456,
-    "prompt_id": "cc0e8a0f-aca4-4881-b4ee-4f1070b36ccf",
-    "attempt": 2,
-    "peak_gpu_memory_mib": 7148,
-    "peak_system_ram_used_bytes": 62618980352
+    "export": "1080p upscale, 864x1536 content, 144px side margins, selected the stable rise after foot placement and reversed it for the descent",
+    "release_tier": "1152x1536-padded-flow",
+    "bytes": 1833412,
+    "technical_checks": {
+      "passed": true,
+      "full_decode": true
+    },
+    "review_encoding": {
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "crf": 19,
+      "audio": false,
+      "faststart": true
+    }
   },
   "bird-dog": {
-    "sha256": "41383351f805609a80f765016cd1d32cfb2329976006778ab870e83b3ea528d5",
+    "sha256": "49f160990bd1dea54a2141fb550990912440ff7a620e7551f9e824270a748f0e",
     "review": {
       "accepted": true,
-      "notes": "Candidate 2 reviewed at normal 1x browser playback through the eight-second end and in 24 intermediate frames. It now performs two distinct opposite arm-and-leg pairs: the nearer hand visibly leaves the mat for the second reach while the farther hand supports, and the supporting knee switches. Both pairs return to all fours. Trainer identity, clothing, limbs and floor contact remain coherent; trunk remains level, camera fixed and hands and feet visible. Opening and closing posture match without a cut.",
-      "reviewed_at": 1788606287.703895
+      "notes": "Checked the complete eight-second loop at 1x, 16 samples and close side views. From all fours the far arm reaches first and the opposite leg follows to hip height, then both return to the mat. Support palm and knee stay grounded and trunk stays level. Shows one side. Trainer, clothing, mat, lighting and camera remain consistent, including visible fingertips and shoes.",
+      "reviewed_at": 1798527508.1402714
     },
     "settings": {
-      "width": 768,
-      "height": 1024,
-      "fps": 24,
+      "width": 1152,
+      "height": 1536,
       "frames": 192,
-      "steps": 20,
-      "turbo": false,
-      "tiled_decode": false,
-      "seed": 71871469272555
+      "fps": 24
     },
     "sources": [
       {
@@ -229,19 +227,25 @@
         "sha256": "b354584c6d8b93ac529e42d944a68bdf88db94b4017feb6c4840670ffda2bbfe"
       }
     ],
-    "workflow_sha256": "7eed906c830e65087f4e7e3e9256e44ab463d916f3b5b0e9ebe9c4dfc03d245c",
-    "prompt": "Photorealistic exercise instruction: Bird dog. The same adult female trainer as the supplied reference images, with identical face, hair, dark workout clothing, lime shoes, proportions, equipment, room and lighting. One continuous locked-off tripod shot. Entire body and all working equipment remain visible. Natural controlled movement at real speed; anatomically coherent joints and hands, stable contact with the floor and equipment. The reference poses constrain the movement. Begin on hands and knees. Extend the opposite arm and leg shown in the reference, pause with a level trunk, and return to all fours. Then extend the other opposite arm and leg, pause and return. Keep hips facing down, supporting joints fixed and the reach long rather than high. Return smoothly to the opening pose, with matched body position and zero camera movement at the loop boundary. No cuts, zooms, panning, morphing, sliding feet, extra limbs, text, logos, music, speech, or theatrical gestures. Audio: silence. Exactly two DIFFERENT opposite arm-and-leg pairs. During seconds 1 to 3, perform the reference reach and return both limbs to all fours. During seconds 4 to 6, clearly lift the hand NEARER THE CAMERA off the mat and reach it forward while extending the other leg; the farther hand now supports the body. Switch which hand and knee support the body. Return to all fours by second 7.5. Do not repeat the first pair twice. Keep all four limbs anatomically distinct throughout the support exchange.",
+    "source": "https://flow.google.com/u/3/project/f1cfc3f8-f062-429a-9db2-0343e0b39c64/chat/3b54d947-c5a0-42b0-b7f6-45204225edd7",
     "models": {
-      "unet_name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
-      "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
-      "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+      "image": "Nano Banana 3",
+      "video": "Omni 1.2 Flash"
     },
-    "elapsed_seconds": 1327,
-    "bytes": 931575,
-    "prompt_id": "0adfc20a-aade-4a97-a18c-44d6140a21e8",
-    "attempt": 2,
-    "peak_gpu_memory_mib": 7272,
-    "peak_system_ram_used_bytes": 65055682560
+    "export": "1080p upscale, 864x1536 content, 144px side margins, reach retimed with a reversed return to all fours",
+    "release_tier": "1152x1536-padded-flow",
+    "bytes": 1241570,
+    "technical_checks": {
+      "passed": true,
+      "full_decode": true
+    },
+    "review_encoding": {
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "crf": 19,
+      "audio": false,
+      "faststart": true
+    }
   },
   "cable-chest-press": {
     "sha256": "b7d09e5dde91ced08f15b75cd77c516fcf0f002d77994bc0524b843d1d8f139f",
@@ -540,21 +544,17 @@
     "release_tier": "1152x1536-high-resolution"
   },
   "forearm-plank": {
-    "sha256": "0e5543483042e01844b1683c7986b3a490a6f1a9bb9f648b475daf188cc5d5da",
+    "sha256": "4210d738e135e95a2aa840f9bb688051bcbb91c23aa28ed36be28c9b13957fcf",
     "review": {
       "accepted": true,
-      "notes": "Compared the straight-plank finish reference used as opening, 24 intermediate frames, full-resolution torso crops at frames 0/50/100/150 and uninterrupted normal-speed playback through 8 seconds. Stable forearm-plank hold with subtle abdominal/ribcage breathing motion; pelvis and long legs maintain alignment without the previous hip dips. Forearms, elbows and toes retain contact, hands and trainer anatomy remain consistent. Mat, room, camera and full-body framing stay fixed, with matching loop posture. No sliding, morphing, cuts or dynamic repetitions.",
-      "reviewed_at": 1788633499.17903
+      "notes": "Reviewed the full hold at 1x, intermediate frames and enlarged side views. Forearms rest on the mat with elbows under the shoulders and toes staying in place. Small breathing movements occur without a shift in the hips or a change of posture. The trainer, ponytail, outfit, shoes, mat and warm studio match the source photo. Head and feet stay in shot.",
+      "reviewed_at": 1798527507.772042
     },
     "settings": {
-      "width": 768,
-      "height": 1024,
-      "fps": 24,
+      "width": 1152,
+      "height": 1536,
       "frames": 192,
-      "steps": 20,
-      "turbo": false,
-      "tiled_decode": false,
-      "seed": 225758526975619
+      "fps": 24
     },
     "sources": [
       {
@@ -573,19 +573,25 @@
         "sha256": "29c6cf6fe31ec493cf324f5fa6d6663c7813cd2a68e9ab7df1ff09612f63e078"
       }
     ],
-    "workflow_sha256": "7eed906c830e65087f4e7e3e9256e44ab463d916f3b5b0e9ebe9c4dfc03d245c",
-    "prompt": "Photorealistic exercise instruction: Forearm plank. The same adult female trainer as the supplied reference images, with identical face, hair, dark workout clothing, lime shoes, proportions, equipment, room and lighting. One continuous locked-off tripod shot. Entire body and all working equipment remain visible. Natural controlled movement at real speed; anatomically coherent joints and hands, stable contact with the floor and equipment. The reference poses constrain the movement. Maintain the full forearm plank in the reference for all eight seconds, with a straight line from head through hips to heels. Keep elbows, forearms and toes in fixed contact. The pelvis stays at exactly the same height; no hip sag, arching, rocking, piking, knee bend or release. Show only subtle expansion of the ribcage with natural quiet breathing and a small natural blink. Do not move the pelvis with each breath. Return smoothly to the opening pose, with matched body position and zero camera movement at the loop boundary. No cuts, zooms, panning, morphing, sliding feet, extra limbs, text, logos, music, speech, or theatrical gestures. Audio: silence. The full straight-plank reference is the opening and ending posture. Hold a rigid aligned trunk throughout: pelvis does not rise or fall, spine does not bend and knees do not drop. Only very small ribcage expansion and a natural blink are visible. No hip dips or dynamic repetitions.",
+    "source": "https://flow.google.com/u/3/project/f1cfc3f8-f062-429a-9db2-0343e0b39c64/chat/b5040434-fd74-4a54-950d-3cda86d85b5b",
     "models": {
-      "unet_name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
-      "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
-      "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+      "image": "Nano Banana 3",
+      "video": "Omni 1.2 Flash"
     },
-    "elapsed_seconds": 1328,
-    "bytes": 417142,
-    "prompt_id": "5299e5a0-c860-4958-b80d-043dd7b8b3b9",
-    "attempt": 2,
-    "peak_gpu_memory_mib": 7178,
-    "peak_system_ram_used_bytes": 62383480832
+    "export": "1080p upscale, 864x1536 content, 144px side margins",
+    "release_tier": "1152x1536-padded-flow",
+    "bytes": 998797,
+    "technical_checks": {
+      "passed": true,
+      "full_decode": true
+    },
+    "review_encoding": {
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "crf": 19,
+      "audio": false,
+      "faststart": true
+    }
   },
   "glute-bridge": {
     "sha256": "bf59334b0f9d4c3439aa1f8e73c75a4048500d5ffbd0f6aeec89c4329634214d",
@@ -1660,6 +1666,56 @@
     "export": "1080p upscale, 864x1536 content, 144px side margins, release retimed and reversed for the tuck, then played forward to return",
     "release_tier": "1152x1536-padded-flow",
     "bytes": 1337572,
+    "technical_checks": {
+      "passed": true,
+      "full_decode": true
+    },
+    "review_encoding": {
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "crf": 19,
+      "audio": false,
+      "faststart": true
+    }
+  },
+  "reverse-lunge": {
+    "sha256": "39b4c4aca2257ea333eb0b29b7d7bb5a015b648bae79f79c7f939ec3fb9c06a0",
+    "review": {
+      "accepted": true,
+      "notes": "Rechecked all three candidates at normal speed and inspected the feet and depth frame by frame. This one shows a single step back, both knees bending, then a return to standing. The front shoe stays planted and the hands stay at the hips. The lunge is shallower than the middle photo. Both deeper takes shifted the front foot. The trainer, clothing, full framing and room remain stable.",
+      "reviewed_at": 1798527508.9235919
+    },
+    "settings": {
+      "width": 1152,
+      "height": 1536,
+      "frames": 192,
+      "fps": 24
+    },
+    "sources": [
+      {
+        "phase": "start",
+        "path": "public/exercises/phase-guides/reverse-lunge-start.webp",
+        "sha256": "54ebc8fc04e927fe3e3beb40178d96c63a36f00d7176e84c85a4969fc020a161"
+      },
+      {
+        "phase": "middle",
+        "path": "public/exercises/phase-guides/reverse-lunge-middle.webp",
+        "sha256": "c6bf293b10739ef861d6b7665ed85a4ff265db82ad66e8459203bc548c561464"
+      },
+      {
+        "phase": "finish",
+        "path": "public/exercises/phase-guides/reverse-lunge-finish.webp",
+        "sha256": "abfc67cffc4d799e81ab6741058c919b487cb150748f62366c6e87b5dc27deec"
+      }
+    ],
+    "source": "https://flow.google.com/u/3/project/f1cfc3f8-f062-429a-9db2-0343e0b39c64/chat/28155b9c-c9fe-4a79-9d0f-8708545077ad",
+    "models": {
+      "image": "Nano Banana 3",
+      "video": "Omni 1.2 Flash"
+    },
+    "export": "1080p upscale, 864x1536 content, 144px side margins",
+    "release_tier": "1152x1536-padded-flow",
+    "bytes": 2170291,
     "technical_checks": {
       "passed": true,
       "full_decode": true
