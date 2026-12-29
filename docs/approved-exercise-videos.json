@@ -1521,5 +1521,155 @@
     },
     "photo_source": "7fd933c:public/exercises/videos/upper-trap-stretch.mp4",
     "photo_source_sha256": "6d9d2ef7d222333df8c7954c6759520de4bd0bddc5cefb15a044e5c9ba0226b2"
+  },
+  "plank-rotation": {
+    "sha256": "b6b0e778512d2cd854198d05e74a141502e16f269c1e9fe3bf46d19eb3f2432e",
+    "review": {
+      "accepted": true,
+      "notes": "Reviewed at 1x with intermediate frames and close views against the TrainWell photos. The trainer opens toward the camera, reaches upward, pauses and replaces her palm in high plank. Both feet stay on the floor and the supporting hand stays planted. The one-sided demonstration keeps her fingertips and shoes visible. Face, ponytail, charcoal tank, leggings, lime shoes, studio and camera remain consistent.",
+      "reviewed_at": 1798519942.2211275
+    },
+    "settings": {
+      "width": 1152,
+      "height": 1536,
+      "frames": 192,
+      "fps": 24
+    },
+    "sources": [
+      {
+        "phase": "start",
+        "path": "public/exercises/phase-guides/plank-rotation-start.webp",
+        "sha256": "9342837c9e8e1bc7e7985a6d0df9bef42af13d6f7aed0b118e60072468ce6ddb"
+      },
+      {
+        "phase": "middle",
+        "path": "public/exercises/phase-guides/plank-rotation-middle.webp",
+        "sha256": "af905ef5ff177f69b5206e2e0b4e8dc070f2b3f79a850f23f5645f4ccf34364a"
+      },
+      {
+        "phase": "finish",
+        "path": "public/exercises/phase-guides/plank-rotation-finish.webp",
+        "sha256": "dea2e0cfd09e89961d21529db9b4ce4980935096ce14941973f7861648809fb8"
+      }
+    ],
+    "source": "https://flow.google.com/u/3/project/f1cfc3f8-f062-429a-9db2-0343e0b39c64/chat/69179862-19fb-4594-ab77-1961c411dcad",
+    "models": {
+      "image": "Nano Banana 3",
+      "video": "Omni 1.2 Flash"
+    },
+    "export": "1080p upscale, 864x1536 content, 144px side margins",
+    "release_tier": "1152x1536-padded-flow",
+    "bytes": 1556096,
+    "technical_checks": {
+      "passed": true,
+      "full_decode": true
+    },
+    "review_encoding": {
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "crf": 19,
+      "audio": false,
+      "faststart": true
+    }
+  },
+  "dead-bug": {
+    "sha256": "468447fd89ceb57dd40bc3f968cc289a167d9fffd6a0827f74bd1cf6494adf1c",
+    "review": {
+      "accepted": true,
+      "notes": "Verified the eight-second loop at 1x and in 16 intermediate views. The arm nearest the camera and opposite leg lengthen together and return to tabletop. The other hand and bent knee stay up. Head and trunk remain supported throughout the reach, with both hands and shoes in frame. The wide shot keeps the original trainer, outfit, mat and room consistent. One side is shown.",
+      "reviewed_at": 1798519942.6014373
+    },
+    "settings": {
+      "width": 1152,
+      "height": 1536,
+      "frames": 192,
+      "fps": 24
+    },
+    "sources": [
+      {
+        "phase": "start",
+        "path": "public/exercises/phase-guides/dead-bug-start.webp",
+        "sha256": "7341fdb3efd35b9d7a4976a60ec4cffe48e28274e28500f33f5b6063b149a2e5"
+      },
+      {
+        "phase": "middle",
+        "path": "public/exercises/phase-guides/dead-bug-middle.webp",
+        "sha256": "880f07d3057fac0a3059c0e6ff0810d8aacd2a8e5ddd5cc0b6273ae03bbc786a"
+      },
+      {
+        "phase": "finish",
+        "path": "public/exercises/phase-guides/dead-bug-finish.webp",
+        "sha256": "cbd2035c3f6b5094c77cecf83e21e0ed94d017a154771fd6fe2d2cec82de891c"
+      }
+    ],
+    "source": "https://flow.google.com/u/3/project/f1cfc3f8-f062-429a-9db2-0343e0b39c64/chat/bcbc5a4b-f1d3-4b7f-9db5-5aa329670f8f",
+    "models": {
+      "image": "Nano Banana 3",
+      "video": "Omni 1.2 Flash"
+    },
+    "export": "1080p upscale, 864x1536 content, 144px side margins, reach retimed with a reverse return to tabletop",
+    "release_tier": "1152x1536-padded-flow",
+    "bytes": 1030041,
+    "technical_checks": {
+      "passed": true,
+      "full_decode": true
+    },
+    "review_encoding": {
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "crf": 19,
+      "audio": false,
+      "faststart": true
+    }
+  },
+  "chin-tuck": {
+    "sha256": "beeb321dc1036a44b465a478cd68d876a60f14c51229c67f85cc345757fb652e",
+    "review": {
+      "accepted": true,
+      "notes": "Checked the full eight-second loop at 1x, the full-body profile and 16 close views against a grid. The head glides a short distance back relative to the shoulder, with a gentle chin tuck, brief hold and release. The gaze stays approximately level with natural blinks and small breathing movements. Both feet stay grounded. Trainer, high ponytail, clothing, warm studio and framing match the original setup.",
+      "reviewed_at": 1798519942.9983187
+    },
+    "settings": {
+      "width": 1152,
+      "height": 1536,
+      "frames": 192,
+      "fps": 24
+    },
+    "sources": [
+      {
+        "phase": "start",
+        "path": "public/exercises/phase-guides/chin-tuck-start.webp",
+        "sha256": "4eaf4d1d3774e0d12011f7aad551d16e3738404577f44a69a97943cfc024491f"
+      },
+      {
+        "phase": "middle",
+        "path": "public/exercises/phase-guides/chin-tuck-middle.webp",
+        "sha256": "6b221e677b6ad0513cdaa43da2399a518383d5af7039fb77131fa819f7e34ea9"
+      },
+      {
+        "phase": "finish",
+        "path": "public/exercises/phase-guides/chin-tuck-finish.webp",
+        "sha256": "7d48005844d27067d69609b64963805c58c739cb079efe2348badf2d77e3deed"
+      }
+    ],
+    "source": "https://flow.google.com/u/3/project/f1cfc3f8-f062-429a-9db2-0343e0b39c64/chat/00d16179-d77f-4a55-adb3-4c273408b72a",
+    "models": {
+      "image": "Nano Banana 3",
+      "video": "Omni 1.2 Flash"
+    },
+    "export": "1080p upscale, 864x1536 content, 144px side margins, release retimed and reversed for the tuck, then played forward to return",
+    "release_tier": "1152x1536-padded-flow",
+    "bytes": 1337572,
+    "technical_checks": {
+      "passed": true,
+      "full_decode": true
+    },
+    "review_encoding": {
+      "codec": "h264",
+      "pix_fmt": "yuv420p",
+      "crf": 19,
+      "audio": false,
+      "faststart": true
+    }
   }
 }
