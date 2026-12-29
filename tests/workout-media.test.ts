@@ -16,6 +16,7 @@ const highResolutionExercises = [
 
 const flowExercises = [
   'side-neck-isometric', 'upper-trap-stretch', 'plank-rotation', 'dead-bug', 'chin-tuck',
+  'reverse-lunge', 'forearm-plank', 'bird-dog', 'bench-step-up',
 ] as const;
 
 describe('movement guide videos', () => {
@@ -49,7 +50,7 @@ describe('movement guide videos', () => {
   });
 
   it.each(Object.entries(videos))('connects %s to its MP4 at either deployment base path', (id, video) => {
-    expect(exerciseCatalog[id].video).toContain(`${video}?v=20261229-guides`);
+    expect(exerciseCatalog[id].video).toContain(`${video}?v=20261229-fullres`);
     expect(readFileSync(resolve('public', video.slice(1))).subarray(4, 8).toString()).toBe('ftyp');
   });
 
@@ -74,6 +75,7 @@ describe('movement guide videos', () => {
 
   it.each(Object.entries(approved))('ships the unchanged reviewed %s candidate', (id, evidence) => {
     const path = resolve('public', videos[id as keyof typeof videos].slice(1));
+    expect(evidence.settings).toMatchObject({ width: 1152, height: 1536, fps: 24 });
     expect(evidence.review.accepted).toBe(true);
     expect(createHash('sha256').update(readFileSync(path)).digest('hex')).toBe(evidence.sha256);
   });
@@ -89,8 +91,7 @@ describe('movement guide videos', () => {
   it('maps one video to each of the 26 exercises', () => {
     expect(Object.keys(exerciseCatalog)).toHaveLength(26);
     expect(Object.keys(videos).sort()).toEqual(Object.keys(exerciseCatalog).sort());
-    const reviewed = Object.keys(videos).filter((id) => id !== 'reverse-lunge');
-    expect(Object.keys(approved).sort()).toEqual(reviewed.sort());
+    expect(Object.keys(approved).sort()).toEqual(Object.keys(videos).sort());
     const files = readdirSync(resolve('public/exercises/videos')).filter((file) => file.endsWith('.mp4'));
     expect(files.sort()).toEqual([...renderedVideos].sort());
   });
