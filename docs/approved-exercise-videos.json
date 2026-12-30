@@ -982,11 +982,11 @@
     "release_tier": "1152x1536-high-resolution"
   },
   "leg-press": {
-    "sha256": "c02813a481db716939a420e63f5b6418bcbe18d565605ebf153dc2a572b0e5c9",
+    "sha256": "625973498c88fdb54c7def70b4d0c902b75f8d71d1e1929adbe839d341368c93",
     "review": {
       "accepted": true,
-      "notes": "The fixed side view keeps the entire sled, both shoes and the trainer in frame. The knees bend together and the loaded footplate travels back up along the rails with both feet in contact. The seat, hips and shoulders stay supported. The trainer, ponytail, clothing and shoes match the reference. Checked at 1x and through the bottom and return.",
-      "reviewed_at": 1798538848.558147
+      "notes": "Compared the video to all three original leg press photos. The trainer retains the same face, ponytail, charcoal top, black leggings and lime shoes. The black seat, grips and three-hole weight beside the trainer move up the twin rails together and return. The low angled footplate and base stay fixed, the shoes remain in contact and the knees retain a small bend at extension. Reviewed the full loop at normal speed, including intermediate frames, the turnaround and the seam.",
+      "reviewed_at": 1798604159.3812788
     },
     "settings": {
       "width": 1152,
@@ -1011,14 +1011,14 @@
         "sha256": "e2e1aa35f48c6ffe804b08dbadda05e00531ba5b8cc4d42d6665cf9e7e69dbb1"
       }
     ],
-    "source": "https://flow.google.com/u/3/project/f1cfc3f8-f062-429a-9db2-0343e0b39c64/chat/15f33c6d-6c18-4b15-a187-6bcb55ae4955",
+    "source": "https://flow.google.com/u/3/project/f1cfc3f8-f062-429a-9db2-0343e0b39c64/chat/a3e156a6-0f11-4663-8088-14509af663fe",
     "models": {
       "image": "Nano Banana 3",
       "video": "Omni 1.2 Flash"
     },
-    "export": "1080p upscale, 864x1536 content, 144px side margins. Fixed-seat inclined sled. The controlled descent and press from frames 0 to 109 are retimed to end with a soft bend, excluding the long hold at extension.",
+    "export": "Flow 1080p upscale from two Nano Banana 3 poses based on the original leg press start photo. Retimed source frames 22 through 80 to four seconds with motion interpolation, then reversed that press for a controlled return. Trimmed only empty room above and below. Added 36 px side margins on each side.",
     "release_tier": "1152x1536-padded-flow",
-    "bytes": 1614530,
+    "bytes": 2192452,
     "technical_checks": {
       "passed": true,
       "full_decode": true
