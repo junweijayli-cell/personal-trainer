@@ -51,7 +51,7 @@ describe('movement guide videos', () => {
   });
 
   it.each(Object.entries(videos))('connects %s to its MP4 at either deployment base path', (id, video) => {
-    expect(exerciseCatalog[id].video).toContain(`${video}?v=20261229-form`);
+    expect(exerciseCatalog[id].video).toContain(`${video}?v=20261230-legpress`);
     expect(readFileSync(resolve('public', video.slice(1))).subarray(4, 8).toString()).toBe('ftyp');
   });
 
